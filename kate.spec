@@ -141,8 +141,9 @@ Extensions for the Kate editor.
 %{_qtdir}/plugins/kf6/ktexteditor/eslintplugin.so
 %{_qtdir}/plugins/kf6/ktexteditor/externaltoolsplugin.so
 %{_qtdir}/plugins/kf6/ktexteditor/formatplugin.so
-%{_qtdir}/plugins/kf6/ktexteditor/katebacktracebrowserplugin.so
 %{_qtdir}/plugins/kf6/ktexteditor/katebuildplugin.so
+%{_qtdir}/plugins/kf6/ktexteditor/katedeploymentplugin.so
+%{_qtdir}/plugins/kf6/ktexteditor/gitdecorationsplugin.so
 %{_qtdir}/plugins/kf6/ktexteditor/katecloseexceptplugin.so
 %{_qtdir}/plugins/kf6/ktexteditor/katecolorpickerplugin.so
 %{_qtdir}/plugins/kf6/ktexteditor/katectagsplugin.so
@@ -222,7 +223,6 @@ install -m 0644 %{SOURCE1} %{buildroot}%{_datadir}/applications/kwriteroot.deskt
 %find_lang kate --with-man --with-html
 %find_lang katecompilerexplorer
 %find_lang katepart --with-html
-%find_lang katebacktracebrowserplugin
 %find_lang katebuild-plugin
 %find_lang katebookmarksplugin
 %find_lang katecloseexceptplugin
@@ -250,6 +250,8 @@ install -m 0644 %{SOURCE1} %{buildroot}%{_datadir}/applications/kwriteroot.deskt
 %find_lang rainbowparens
 %find_lang rbqlplugin
 %find_lang kateshownonprintableplugin
+%find_lang katedeployment
+mv katedeployment.lang katedeploymentplugin.lang
 mv kwrite.lang kwrite_lang
 cat *plugin.lang >plugins_lang
 rm *plugin.lang
